@@ -6,13 +6,6 @@ Senior technology consultant at Reply. Founder on the side.
 
 [renepupala.com](https://renepupala.com) · [LinkedIn](https://www.linkedin.com/in/renepupala) · [X](https://x.com/mstiik4L) · renepupala@outlook.com
 
-## Highlights
-
-- **Fastest graduate in Retail Reply's history to reach Senior.**
-- **BA AI operating system** for a global luxury brand's ERP transformation. PBIs: a week → a day. Status reports: 2 hours → 20 minutes.
-- **Agent suite** for a global tech company's CX team. A full working day back every week, 100% adoption.
-- **askEric** took Dubai brokers' lead qualification from 30+ hours a week to zero. Hackathon to production in 6 weeks.
-
 ## Projects
 
 - **[askEric](https://askeric.io)**: a WhatsApp property agent for Dubai. In commercial talks with 3 brokerages.
