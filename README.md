@@ -1,8 +1,8 @@
 # rené pupala
 
-**Operator and builder, London.** Most internal tools die quietly. I build the ones teams keep using.
+**Operator and builder, London.** 
 
-Senior technology consultant at Reply. Founder on the side.
+Senior technology consultant at REPLY. Founder on the side.
 
 [renepupala.com](https://renepupala.com) · [LinkedIn](https://www.linkedin.com/in/renepupala) · [X](https://x.com/mstiik4L) · renepupala@outlook.com
 
