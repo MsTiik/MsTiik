@@ -1,127 +1,53 @@
-# Hey, I'm Rene 👋🏼
+# rené pupala
 
-> **Product engineer · Muslim founder · London**  
+**Operator and builder, London.** Most internal tools die quietly. I build the ones teams keep using.
 
-CS background. The past few years, working as a Senior Tech Consultant, I've been at
-the intersection of tech and people. Product, design, customer research, architecture, stakeholder
-translation. That's the day job. Now I'm back to engineering thanks to AI.
+Senior technology consultant at Reply by day, founder the rest of the time. Agents write the code. I decide what should exist, and whether what came back is any good.
 
-📫 [rene@eightyeight.ai](mailto:rene@eightyeight.ai)
+[renepupala.com](https://renepupala.com) · [LinkedIn](https://www.linkedin.com/in/renepupala) · [X](https://x.com/mstiik4L) · renepupala@outlook.com
 
-## Now building
+## What changed because of it
 
-### 🏠 [askEric](https://askeric.io) · Proptech
+- **A BA AI operating system on a global luxury brand's ERP transformation.** A week of PBI writing now takes one focused day. The weekly status report went from two hours to under twenty minutes.
+- **askEric.** Dubai brokerages were losing 30+ hours a week to manual lead qualification. The WhatsApp agent took it to zero. Hackathon to production in six weeks, built alone, now in commercial talks with three brokerages.
+- **An agent suite for a global tech company's CX team.** A full working day back every week, 100% adoption.
+- **Salah Flow.** A free, ad-free prayer tracker for reverts. 1,000+ downloads with no ad spend, 1M+ views a month on Instagram, and recommended by ChatGPT.
 
-**A WhatsApp agent that turns property enquiries into warm, qualified leads for
-brokers.** Pursuing pilots with design-partner brokerages in Dubai, already running
-in production. Lots more coming. Take a peek at [askeric.io](https://askeric.io).
+## Building now
 
+**[askEric](https://askeric.io)** · live in Dubai  
+An agent built on primitives and tools rather than a fixed decision flow, with evals that test every change against simulated buyers before it ships.  
 <sub>`Claude` · `Vercel AI SDK` · `Next.js` · `Neon` · `WhatsApp Cloud API` · `Groq Whisper`</sub>
 
-<sub>🟢 Live · Dubai</sub>
-
-## Shipped & live
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 [FrameCoach](https://framecoach.io)
-
-**An AI camera coach for filmmakers.** Pro-mobile shooting
-*and* connected DSLR / mirrorless coaching in one app. It
-translates creative intent ("protect highlights", "warm mood",
-"headroom feels off") into ranked, actionable adjustments,
-with one-tap auto-apply on supported cameras.
-
-<sub>`Swift / AVFoundation` · `Expo` · `OpenAI` · `whisper.rn` · `RevenueCat`</sub>
-
-<sub>🟢 Live on the App Store · iOS · Accelerator-backed</sub>
-
-<sub>📫 [contact@framecoach.io](mailto:contact@framecoach.io)</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🤲🏼 [Salah Flow](https://salahflow.com)
-
-**An ad-free prayer tracker, built with my wife.** Helps you
-visualise your salah journey: calm, clarity, no clutter.
-Step into the flow.
-
+**[Salah Flow](https://salahflow.com)** · live on iOS  
+Free forever, ad-free forever. Also open for agents: [salah-flow-agent](https://github.com/MsTiik/salah-flow-agent) has its skills, MCP servers and Agent Plugins manifest.  
 <sub>`React` · `Capacitor` · `Supabase`</sub>
 
-<sub>🟢 Live on the App Store</sub>
+**[Topographic](https://renepupala.com/topographic)** · side project  
+Type a GitHub username and get that public year drawn as a contour map, with a tower for every day, ranked on four boards.
 
-<sub>📫 [rene@salahflow.com](mailto:rene@salahflow.com)</sub>
+## Paused
 
-</td>
-</tr>
-</table>
+**[FrameCoach](https://framecoach.io)** · co-founder and CTO  
+An AI camera coach for Sony and Canon. A real exposure engine, scene understanding, and a networking layer that ran the camera's Wi-Fi and mobile data at once. Took a 900-strong film-school community into private, then open beta.  
+<sub>`Swift` · `AVFoundation` · `Expo` · `OpenAI` · `Promptfoo`</sub>
 
 ## The lab
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **[Probe](https://github.com/MsTiik/Probe)**: a 24-hour hackathon build that turns user interviews into shipped code. Hover any part of the product to see the customer quote that put it there.
+- **[arabic-amar](https://github.com/MsTiik/arabic-amar)**: a gamified web app for the AMAR Arabic course.
+- **[qvm](https://github.com/MsTiik/quran-video-maker-ffmpeg)**: a CLI that generates Quran verse videos with `ffmpeg`.
 
-#### 🔬 [Probe](https://github.com/MsTiik/Probe)
-Your AI product research and development team. An agentic
-workflow for getting from idea to validated direction faster.
+## How I build
 
-<sub>`TypeScript`</sub>
+- Agents are the build method, not an assistant on the side.
+- Evals before shipping, so quality is measured rather than argued.
+- Decisions written down with the reasoning, so the next person or agent starts oriented.
+- Test what would hurt if it broke. Leave the rest alone.
 
-</td>
-<td width="50%" valign="top">
+## Stack
 
-#### 📰 [Reddit Scrapper](https://github.com/MsTiik/Reddit_Scrapper)
-Mines Reddit for marketing pain points via GPT. Built to
-fuel [FrameCoach](https://framecoach.io)'s growth experiments.
-
-<sub>`Python` · `OpenAI`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🕌 [Quran Video Maker (qvm)](https://github.com/MsTiik/quran-video-maker-ffmpeg)
-A CLI that generates Quran verse videos: fast, scriptable,
-`ffmpeg`-powered.
-
-<sub>`C++` · `ffmpeg`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌙 [arabic-amar](https://github.com/MsTiik/arabic-amar)
-A gamified web app based on Ustadh Abdur Rahman's AMAR
-Arabic course.
-
-<sub>`TypeScript`</sub>
-
-</td>
-</tr>
-</table>
-
-## My stack
-
-**Languages:** `TypeScript` · `Python` · `Swift` · `C++`  
-**Frontend:** `React` · `React Native` · `shadcn/ui`  
-**Mobile:** `Expo` · `Capacitor` · `AVFoundation`  
-**Backend & data:** `Neon` · `Drizzle` · `Supabase` (Edge Functions) · `Deno`  
-**AI / agents:** `Claude` · `Vercel AI SDK` · `OpenAI` · `MCP` · `Groq` · `PyTorch` · `promptfoo`  
-**Product infra:** `RevenueCat` · `PostHog` · `Sentry` · `EAS`  
-**Design:** `Figma` · `Framer` · `Miro`
-
-<sub>**Past lives:** earlier in my career I shipped with `Java` · `PHP` · `Django` · `Node` · `jQuery` · `HTML/CSS` · `MongoDB`. Still happy in any of them.</sub>
-
-## Connect
-
-[![Website](https://img.shields.io/badge/-askeric.io-f59e0b?style=for-the-badge&logo=safari&logoColor=white&labelColor=1c1917)](https://askeric.io)
-[![X](https://img.shields.io/badge/-@MsTiik4L-1c1917?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MsTiik4L)
-[![LinkedIn](https://img.shields.io/badge/-Rene_Pupala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1c1917)](https://linkedin.com/in/renepupala)
-[![Email](https://img.shields.io/badge/-rene@eightyeight.ai-1c1917?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rene@eightyeight.ai)
-
-<sub>Brokers, filmmakers, Muslims after a calmer prayer tracker, or anyone shipping
-something interesting: I'd love to hear from you.</sub>
+**AI:** `Claude` · `Claude Code` · `Agent SDK` · `Vercel AI SDK` · `MCP` · `Promptfoo` · `OpenAI` · `Groq`  
+**Product:** `TypeScript` · `Next.js` · `Astro` · `React Native` · `Expo` · `Swift`  
+**Data:** `Postgres` · `Neon` · `Supabase` · `PostHog`  
+**Design:** `Figma` · `Paper`
